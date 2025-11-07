@@ -1,6 +1,8 @@
 const forms = document.querySelector(".forms"); 
 const links = document.querySelectorAll(".link");
 
+// this is me adding some commits
+
 links.forEach(link => { link.addEventListener
     ("click", () => { forms.classList.toggle("show-signup"); }) })
 
